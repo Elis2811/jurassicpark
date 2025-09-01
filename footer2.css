@@ -1,0 +1,194 @@
+<html>
+<head>
+<title> ABOUT </title>
+<link rel="stylesheet" href="about.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .footer {
+      background: #222;
+      color: #ccc;
+      padding: 40px 20px 10px;
+    }
+
+    .footer-container {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .footer-column {
+      flex: 1;
+      min-width: 250px;
+      margin: 20px;
+    }
+
+    .footer-column h3 {
+      color: #fff;
+      margin-bottom: 15px;
+      font-size: 18px;
+      border-bottom: 1px solid #444;
+      padding-bottom: 8px;
+    }
+
+    .footer-column p {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    /* Social links */
+    .social-links a {
+      display: block;
+      color: #ccc;
+      margin: 8px 0;
+      font-size: 14px;
+      text-decoration: none;
+    }
+
+    .social-links a i {
+      margin-right: 10px;
+      width: 22px;
+      text-align: center;
+      font-size: 16px;
+    }
+
+    .social-links a:hover {
+      color: #fff;
+    }
+
+    /* Contact info */
+    .contact-info p {
+      margin: 8px 0;
+      font-size: 14px;
+    }
+
+    .contact-info i {
+      margin-right: 10px;
+      color: #ff9800;
+    }
+
+    /* Footer bottom */
+    .footer-bottom {
+      text-align: center;
+      border-top: 1px solid #444;
+      margin-top: 20px;
+      padding-top: 15px;
+      font-size: 13px;
+      color: #aaa;
+    }
+
+    .footer-bottom a {
+      margin-left: 15px;
+      color: #aaa;
+      text-decoration: none;
+    }
+
+    .footer-bottom a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+ 	 <div class="hero">
+ 	 
+        <nav>
+		<img src="https://static.vecteezy.com/system/resources/previews/027/075/997/non_2x/jurassic-park-logo-transparent-free-png.png" class="logo">
+
+<ul>
+
+<li> <a href="video.html"> HOME  </a> </li>
+<li> <a href="ind2.html"> EXPLORE </a> </li>
+<li> <a href="gallery.html"> GALLERY  </a> </li>
+</ul>
+</nav>
+</div>
+<video autoplay loop muted play-inline class="bcvideo">
+<source src="aesteroids.mp4" type="">
+</video>
+<div class="ss">
+<div class="content">
+<div class="ww">
+<p>
+
+<br> About Jurassic World Dinosaurs<br> <br>
+
+Welcome to *Jurassic World Dinosaurs* — a website created for fans, learners, and anyone who’s ever been fascinated by the amazing dinosaurs featured in the **Jurassic World** movies.<br><br>
+
+Here, we go beyond the action and bring you real information about these incredible prehistoric creatures. On this site, you’ll find facts about a variety of dinosaurs, including:<br><br>
+
+* **The period they lived in** (Jurassic, Cretaceous, etc.)<br>
+* **Their diet** (carnivore, herbivore, or omnivore)<br>
+* **Their size** — how big or small they actually were<br>
+* **Other cool facts**, like behavior, fossil discoveries, and how accurate the movie versions are<br><br>
+
+We cover both well-known dinosaurs like the **Tyrannosaurus rex**, **Velociraptor**, and **Triceratops**, as well as some of the movie’s fictional hybrids like the **Indominus rex** and **Indoraptor**. Whether you're here for fun or to learn something new, our goal is to help you explore the world of dinosaurs in a way that's simple, interesting, and easy to understand.<br><br>
+
+So, if you're ready to dive into the world of prehistoric giants — both real and imagined — you're in the right place!<br><br>
+
+
+Let me know if you want it customized for kids, students, or a theme park setting!<br><br>
+
+
+
+</div>
+	</p>
+	</div>
+	</div>
+</body>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Footer Design</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <footer class="footer">
+    <div class="footer-container">
+      
+      <!-- About -->
+      <div class="footer-column">
+        <h3>More About Company</h3>
+        <p>
+          Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
+          sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
+        </p>
+        <p>- Patrick Victoria, CEO</p>
+      </div>
+
+      <!-- Social -->
+      <div class="footer-column">
+        <h3>Keep Connected</h3>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i> Like us on Facebook</a>
+          <a href="#"><i class="fab fa-twitter"></i> Follow us on Twitter</a>
+          <a href="#"><i class="fab fa-google-plus-g"></i> Add us on Google Plus</a>
+          <a href="#"><i class="fab fa-dribbble"></i> Follow us on Dribbble</a>
+          <a href="#"><i class="fab fa-pinterest"></i> Follow us on Pinterest</a>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-column">
+        <h3>Contact Information</h3>
+        <div class="contact-info">
+          <p><i class="fas fa-home"></i> The company name</p>
+          <p><i class="fas fa-map-marker-alt"></i> Lorem ipsum dolor, Glasgow Dr 40 Fe 72</p>
+          <p><i class="fas fa-phone"></i> 1234567890</p>
+          <p><i class="fas fa-envelope"></i> contact@example.com</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom">
+      © 2016 Simple Footer Widget. All Rights Reserved | Design by W3layouts
+      <a href="#">Company Information</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+    </div>
+  </footer>
+</body>
+</html>
